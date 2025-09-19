@@ -1,0 +1,5 @@
+streamlit
+ppandas
+matplotlib
+seaborn
+scikil-learn
